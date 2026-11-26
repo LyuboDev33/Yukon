@@ -81,7 +81,7 @@
     </div>
 
     <!-- Cookies Modal -->
-    {{-- <div class="cookies__modal shadow">
+    <div class="cookies__modal shadow">
 
         <img class="cookies" src="{{ asset('assets/images/cookie.webp') }}" alt="Бисквитки">
 
@@ -98,7 +98,7 @@
             </div>
         </div>
 
-    </div> --}}
+    </div>
 
 
 
@@ -139,6 +139,7 @@
     <script>
         document.addEventListener('DOMContentLoaded', function() {
             initializeFancybox();
+            initLazyVideos();
             // initializeChoicesJS();
 
             new SlimSelect({
@@ -164,42 +165,59 @@
             Fancybox.bind('[data-fancybox]', {});
         }
 
+          function initLazyVideos() {
+            const videoWrappers = document.querySelectorAll('.packaging-video');
+
+            if (!videoWrappers.length) {
+                return;
+            }
+
+            videoWrappers.forEach(function(wrapper) {
+                const video = wrapper.querySelector('.lazy-video');
+                const playButton = wrapper.querySelector('.packaging-video-play');
+
+                if (!video || !playButton) {
+                    return;
+                }
+
+                playButton.addEventListener('click', async function() {
+                    const source = video.querySelector('source[data-src]');
+
+                    if (source) {
+                        source.src = source.dataset.src;
+                        source.removeAttribute('data-src');
+
+                        video.load();
+                    }
+
+                    try {
+                        await video.play();
+                    } catch (error) {
+                        console.error('Video playback failed:', error);
+                    }
+                });
+
+                video.addEventListener('play', function() {
+                    playButton.classList.add('is-hidden');
+
+                    document.querySelectorAll('.packaging-video video').forEach(function(otherVideo) {
+                        if (otherVideo !== video) {
+                            otherVideo.pause();
+                        }
+                    });
+                });
+
+                video.addEventListener('pause', function() {
+                    playButton.classList.remove('is-hidden');
+                });
+
+                video.addEventListener('ended', function() {
+                    playButton.classList.remove('is-hidden');
+                });
+            });
+        }
 
 
-        // function initializeChoicesJS() {
-        //     if (typeof Choices === 'undefined') {
-        //         return;
-        //     }
-
-        //     const attributeSelects = document.querySelectorAll(
-        //         '.attribute-choice'
-        //     );
-
-        //     if (attributeSelects.length === 0) {
-        //         return;
-        //     }
-
-        //     attributeSelects.forEach(function(select) {
-        //         if (select.dataset.choicesInitialized === 'true') {
-        //             return;
-        //         }
-
-        //         new Choices(select, {
-        //             searchEnabled: true,
-        //             searchChoices: true,
-        //             itemSelectText: '',
-        //             searchResultLimit: -1,
-        //             searchPlaceholderValue: 'Търси стойност...',
-        //             noResultsText: 'Няма намерени резултати',
-        //             noChoicesText: 'Няма налични стойности',
-        //             placeholder: true,
-        //             removeItemButton: true,
-        //             shouldSort: false
-        //         });
-
-        //         select.dataset.choicesInitialized = 'true';
-        //     });
-        // }
     </script>
 
 

@@ -1,30 +1,30 @@
 <x-frontend>
 
     @section('SEO')
-    <title>Автоматична машина за щамповане TSP / KAM | 14 500 €</title>
+        <title>Автоматична машина за щамповане TSP / KAM | 14 500 €</title>
 
-    <meta name="description"
-        content="Автоматична машина за щамповане TSP / KAM за изрязване и обработка на картон и велпапе. Цена: 14 500 €. Разгледайте машината и изпратете запитване.">
+        <meta name="description"
+            content="Автоматична машина за щамповане TSP / KAM за изрязване и обработка на картон и велпапе. Цена: 14 500 €. Разгледайте машината и изпратете запитване.">
 
-    <meta name="robots" content="index, follow">
+        <meta name="robots" content="index, follow">
 
-    <link rel="canonical" href="{{ url()->current() }}">
+        <link rel="canonical" href="{{ url()->current() }}">
 
-    <!-- Open Graph -->
-    <meta property="og:type" content="product">
-    <meta property="og:title" content="Автоматична машина за щамповане TSP / KAM | 14 500 €">
-    <meta property="og:description"
-        content="Машина TSP / KAM за щамповане и изрязване на картон и велпапе. Разгледайте информацията за машината и се свържете с нас за подробности.">
-    <meta property="og:url" content="{{ url()->current() }}">
-    <meta property="og:locale" content="bg_BG">
-    <meta property="og:site_name" content="{{ config('app.name') }}">
+        <!-- Open Graph -->
+        <meta property="og:type" content="product">
+        <meta property="og:title" content="Автоматична машина за щамповане TSP / KAM | 14 500 €">
+        <meta property="og:description"
+            content="Машина TSP / KAM за щамповане и изрязване на картон и велпапе. Разгледайте информацията за машината и се свържете с нас за подробности.">
+        <meta property="og:url" content="{{ url()->current() }}">
+        <meta property="og:locale" content="bg_BG">
+        <meta property="og:site_name" content="{{ config('app.name') }}">
 
-    <!-- Twitter / X -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Автоматична машина за щамповане TSP / KAM | 14 500 €">
-    <meta name="twitter:description"
-        content="Автоматична машина TSP / KAM за щамповане и изрязване на картон и велпапе. Цена: 14 500 €. Изпратете запитване.">
-@endsection
+        <!-- Twitter / X -->
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="twitter:title" content="Автоматична машина за щамповане TSP / KAM | 14 500 €">
+        <meta name="twitter:description"
+            content="Автоматична машина TSP / KAM за щамповане и изрязване на картон и велпапе. Цена: 14 500 €. Изпратете запитване.">
+    @endsection
 
     <!-- Hero Section -->
     <section class="machine-hero">
@@ -54,22 +54,22 @@
         <div class="container">
             <div class="row">
 
-                 <div class="machine-heading">
-                <div>
-                    <span class="machine-category">
-                        Ламинатори
-                    </span>
+                <div class="machine-heading">
+                    <div>
+                        <span class="machine-category">
+                            Ламинатори
+                        </span>
 
-                    <h2>Автоматична машина за щамповане TSP / KAM</h2>
+                        <h2>Автоматична машина за щамповане TSP / KAM</h2>
 
 
+                    </div>
+
+                    <div class="machine-price">
+                        <span>Продажна цена</span>
+                        <strong>14 500 €</strong>
+                    </div>
                 </div>
-
-                <div class="machine-price">
-                    <span>Продажна цена</span>
-                    <strong>14 500 €</strong>
-                </div>
-            </div>
 
                 <!-- Main Content -->
                 <div class="col-lg-8">
@@ -78,16 +78,10 @@
 
                         <div class="machine-gallery">
                             @forelse ($images as $image)
-                                <a
-                                    href="{{ $image }}"
-                                    class="machine-gallery-item"
-                                    data-fancybox="machine-gallery"
-                                >
-                                    <img
-                                        src="{{ $image }}"
-                                        alt="Автоматична машина за щамповане TSP / KAM"
-                                        loading="lazy"
-                                    >
+                                <a href="{{ $image }}" class="machine-gallery-item"
+                                    data-fancybox="machine-gallery">
+                                    <img src="{{ $image }}" alt="Автоматична машина за щамповане TSP / KAM"
+                                        loading="lazy">
 
                                     <span class="machine-image-zoom">
                                         <i class="fas fa-search-plus"></i>
@@ -101,6 +95,21 @@
                                     </p>
                                 </div>
                             @endforelse
+                        </div>
+
+                        <div class="packaging-video">
+
+                            <video class="lazy-video" preload="none" playsinline controls
+                                poster="{{ asset('/assets/images/welcome/ee1a7c6b-6e64-46c3-a6b3-6ffb3a7dc2cf.jpeg') }}"
+                                aria-label="Видео от работата на индустриална машина">
+
+                                <source data-src="{{ asset('/assets/videos/shtampovane.mp4') }}" type="video/mp4">
+                            </video>
+
+                            <button type="button" class="packaging-video-play" aria-label="Пусни второто видео">
+                                <i class="fa fa-play"></i>
+                            </button>
+
                         </div>
 
                         <div class="machine-content-section">
@@ -486,10 +495,7 @@
                                 и възможностите за оглед.
                             </p>
 
-                            <a
-                                href="{{ url('/contact') }}"
-                                class="machine-contact-button"
-                            >
+                            <a href="{{ url('/contact') }}" class="machine-contact-button">
                                 <i class="fas fa-envelope"></i>
                                 Изпратете запитване
                             </a>
@@ -530,7 +536,7 @@
     </section>
 
     <script>
-        document.addEventListener('DOMContentLoaded', function () {
+        document.addEventListener('DOMContentLoaded', function() {
             if (typeof Fancybox !== 'undefined') {
                 Fancybox.bind('[data-fancybox="machine-gallery"]', {});
             }

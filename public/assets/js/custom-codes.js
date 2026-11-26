@@ -257,26 +257,22 @@ function initializeStickyHeader() {
 function cookies() {
     const cookieBox = document.querySelector(".cookies__modal");
     const acceptButton = document.querySelector("#acceptBtn");
-    // const declineButton = document.querySelector("#declineBtn");
 
-    if (document.cookie.includes("cookieBy=Weebix") ||
-        document.cookie.includes("cookieDeclined=true")) {
+    if (!cookieBox || !acceptButton) {
+        return;
+    }
+
+    if (document.cookie.split("; ").includes("yukon=true")) {
         return;
     }
 
     cookieBox.classList.add("show");
 
     acceptButton.addEventListener("click", () => {
-        cookieBox.classList.remove("show");
-        document.cookie = "cookieBy=Weebix; max-age=" + 60 * 60 * 24 * 30 + "; path=/";
-        window.location.reload();
-    });
+        document.cookie = "yukon=true; max-age=2592000; path=/; SameSite=Lax";
 
-    // declineButton.addEventListener("click", () => {
-    //     cookieBox.classList.remove("show");
-    //     document.cookie = "cookieDeclined=true; max-age=" + 60 * 60 * 24 * 30 + "; path=/";
-    //     window.location.reload();
-    // });
+        cookieBox.classList.remove("show");
+    });
 }
 
 

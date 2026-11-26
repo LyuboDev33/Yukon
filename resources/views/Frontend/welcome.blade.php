@@ -131,87 +131,87 @@
 
             <div class="text-slide-wrap">
                 <div class="text-item">
-                    <img src="/assets/images/star-1.png?v=<?= time() ?>" alt="">
+                    <img src="/assets/images/star-1.webp?v=<?= time() ?>" alt="">
                     <h3 class="display-1">Кашони</h3>
                 </div>
                 <div class="text-item">
-                    <img src="/assets/images/star-1.png?v=<?= time() ?>" alt="">
+                    <img src="/assets/images/star-1.webp?v=<?= time() ?>" alt="">
                     <h3 class="display-1">Велпапе</h3>
                 </div>
                 <div class="text-item">
-                    <img src="/assets/images/star-1.png?v=<?= time() ?>" alt="">
+                    <img src="/assets/images/star-1.webp?v=<?= time() ?>" alt="">
                     <h3 class="display-1">Опаковки</h3>
                 </div>
                 <div class="text-item">
-                    <img src="/assets/images/star-1.png?v=<?= time() ?>" alt="">
+                    <img src="/assets/images/star-1.webp?v=<?= time() ?>" alt="">
                     <h3 class="display-1">Транспортни кашони</h3>
                 </div>
                 <div class="text-item">
-                    <img src="/assets/images/star-1.png?v=<?= time() ?>" alt="">
+                    <img src="/assets/images/star-1.webp?v=<?= time() ?>" alt="">
                     <h3 class="display-1">Производство</h3>
                 </div>
 
                 <div class="text-item">
-                    <img src="/assets/images/star-1.png?v=<?= time() ?>" alt="">
+                    <img src="/assets/images/star-1.webp?v=<?= time() ?>" alt="">
                     <h3 class="display-1">Кашони</h3>
                 </div>
                 <div class="text-item">
-                    <img src="/assets/images/star-1.png?v=<?= time() ?>" alt="">
+                    <img src="/assets/images/star-1.webp?v=<?= time() ?>" alt="">
                     <h3 class="display-1">Велпапе</h3>
                 </div>
                 <div class="text-item">
-                    <img src="/assets/images/star-1.png?v=<?= time() ?>" alt="">
+                    <img src="/assets/images/star-1.webp?v=<?= time() ?>" alt="">
                     <h3 class="display-1">Опаковки</h3>
                 </div>
                 <div class="text-item">
-                    <img src="/assets/images/star-1.png?v=<?= time() ?>" alt="">
+                    <img src="/assets/images/star-1.webp?v=<?= time() ?>" alt="">
                     <h3 class="display-1">Транспортни кашони</h3>
                 </div>
                 <div class="text-item">
-                    <img src="/assets/images/star-1.png?v=<?= time() ?>" alt="">
+                    <img src="/assets/images/star-1.webp?v=<?= time() ?>" alt="">
                     <h3 class="display-1">Производство</h3>
                 </div>
             </div>
 
             <div class="text-slide-wrap" aria-hidden="true">
                 <div class="text-item">
-                    <img src="/assets/images/star-1.png?v=<?= time() ?>" alt="">
+                    <img src="/assets/images/star-1.webp?v=<?= time() ?>" alt="">
                     <h3 class="display-1">Кашони</h3>
                 </div>
                 <div class="text-item">
-                    <img src="/assets/images/star-1.png?v=<?= time() ?>" alt="">
+                    <img src="/assets/images/star-1.webp?v=<?= time() ?>" alt="">
                     <h3 class="display-1">Велпапе</h3>
                 </div>
                 <div class="text-item">
-                    <img src="/assets/images/star-1.png?v=<?= time() ?>" alt="">
+                    <img src="/assets/images/star-1.webp?v=<?= time() ?>" alt="">
                     <h3 class="display-1">Опаковки</h3>
                 </div>
                 <div class="text-item">
-                    <img src="/assets/images/star-1.png?v=<?= time() ?>" alt="">
+                    <img src="/assets/images/star-1.webp?v=<?= time() ?>" alt="">
                     <h3 class="display-1">Транспортни кашони</h3>
                 </div>
                 <div class="text-item">
-                    <img src="/assets/images/star-1.png?v=<?= time() ?>" alt="">
+                    <img src="/assets/images/star-1.webp?v=<?= time() ?>" alt="">
                     <h3 class="display-1">Производство</h3>
                 </div>
 
-                <img src="/assets/images/star-1.png?v=<?= time() ?>" alt="">
+                <img src="/assets/images/star-1.webp?v=<?= time() ?>" alt="">
                 <h3 class="display-1">Кашони</h3>
 
                 <div class="text-item">
-                    <img src="/assets/images/star-1.png?v=<?= time() ?>" alt="">
+                    <img src="/assets/images/star-1.webp?v=<?= time() ?>" alt="">
                     <h3 class="display-1">Велпапе</h3>
                 </div>
                 <div class="text-item">
-                    <img src="/assets/images/star-1.png?v=<?= time() ?>" alt="">
+                    <img src="/assets/images/star-1.webp?v=<?= time() ?>" alt="">
                     <h3 class="display-1">Опаковки</h3>
                 </div>
                 <div class="text-item">
-                    <img src="/assets/images/star-1.png?v=<?= time() ?>" alt="">
+                    <img src="/assets/images/star-1.webp?v=<?= time() ?>" alt="">
                     <h3 class="display-1">Транспортни кашони</h3>
                 </div>
                 <div class="text-item">
-                    <img src="/assets/images/star-1.png?v=<?= time() ?>" alt="">
+                    <img src="/assets/images/star-1.webp?v=<?= time() ?>" alt="">
                     <h3 class="display-1">Производство</h3>
                 </div>
             </div>
@@ -918,57 +918,7 @@
         }
 
 
-        function initLazyVideos() {
-            const videoWrappers = document.querySelectorAll('.packaging-video');
-
-            if (!videoWrappers.length) {
-                return;
-            }
-
-            videoWrappers.forEach(function(wrapper) {
-                const video = wrapper.querySelector('.lazy-video');
-                const playButton = wrapper.querySelector('.packaging-video-play');
-
-                if (!video || !playButton) {
-                    return;
-                }
-
-                playButton.addEventListener('click', async function() {
-                    const source = video.querySelector('source[data-src]');
-
-                    if (source) {
-                        source.src = source.dataset.src;
-                        source.removeAttribute('data-src');
-
-                        video.load();
-                    }
-
-                    try {
-                        await video.play();
-                    } catch (error) {
-                        console.error('Video playback failed:', error);
-                    }
-                });
-
-                video.addEventListener('play', function() {
-                    playButton.classList.add('is-hidden');
-
-                    document.querySelectorAll('.packaging-video video').forEach(function(otherVideo) {
-                        if (otherVideo !== video) {
-                            otherVideo.pause();
-                        }
-                    });
-                });
-
-                video.addEventListener('pause', function() {
-                    playButton.classList.remove('is-hidden');
-                });
-
-                video.addEventListener('ended', function() {
-                    playButton.classList.remove('is-hidden');
-                });
-            });
-        }
+      
     </script>
 
 </x-frontend>

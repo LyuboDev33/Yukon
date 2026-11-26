@@ -122,6 +122,21 @@
                             @endforelse
                         </div>
 
+                       <div class="packaging-video">
+
+                        <video class="lazy-video" preload="none" playsinline controls
+                            poster="{{ asset('/assets/images/welcome/ee1a7c6b-6e64-46c3-a6b3-6ffb3a7dc2cf.jpeg') }}"
+                            aria-label="Видео от работата на индустриална машина">
+
+                            <source data-src="{{ asset('/assets/videos/tri-tochkovo.mp4') }}" type="video/mp4">
+                        </video>
+
+                        <button type="button" class="packaging-video-play" aria-label="Пусни второто видео">
+                            <i class="fa fa-play"></i>
+                        </button>
+
+                    </div>
+
 
                         <!-- Seller Description -->
                         <section class="machine-content-section">

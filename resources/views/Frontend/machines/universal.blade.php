@@ -1,23 +1,25 @@
-
 <x-frontend>
 
-     @section('SEO')
+    @section('SEO')
         <title>Ламинатор UNIVERSAL – 1978 г. | 28 500 €</title>
 
-        <meta name="description" content="Ламинатор UNIVERSAL, произведен в Германия през 1978 г. Машината е ремонтирана и е в производство според продавача. Цена: 28 500 €, по договаряне.">
+        <meta name="description"
+            content="Ламинатор UNIVERSAL, произведен в Германия през 1978 г. Машината е ремонтирана и е в производство според продавача. Цена: 28 500 €, по договаряне.">
 
         <meta name="robots" content="index, follow">
 
         <meta property="og:type" content="product">
         <meta property="og:title" content="Ламинатор UNIVERSAL – 1978 г. | 28 500 €">
-        <meta property="og:description" content="Индустриален ламинатор UNIVERSAL, произведен в Германия през 1978 г. Разгледайте техническите характеристики и изпратете запитване.">
+        <meta property="og:description"
+            content="Индустриален ламинатор UNIVERSAL, произведен в Германия през 1978 г. Разгледайте техническите характеристики и изпратете запитване.">
         <meta property="og:url" content="{{ url()->current() }}">
         <meta property="og:locale" content="bg_BG">
         <meta property="og:site_name" content="{{ config('app.name') }}">
 
         <meta name="twitter:card" content="summary_large_image">
         <meta name="twitter:title" content="Ламинатор UNIVERSAL – 1978 г. | 28 500 €">
-        <meta name="twitter:description" content="Индустриален ламинатор UNIVERSAL, произведен в Германия през 1978 г. Цена по договаряне – 28 500 €.">
+        <meta name="twitter:description"
+            content="Индустриален ламинатор UNIVERSAL, произведен в Германия през 1978 г. Цена по договаряне – 28 500 €.">
 
         <link rel="canonical" href="{{ url()->current() }}">
     @endsection
@@ -25,11 +27,7 @@
 
     <!-- Promo Section Start -->
     <section class="machine-hero">
-        <img
-            src="{{ asset('assets/images/promo.jpg') }}"
-            alt=""
-            class="machine-hero-bg"
-        >
+        <img src="{{ asset('assets/images/promo.jpg') }}" alt="" class="machine-hero-bg">
 
         <div class="machine-hero-overlay"></div>
 
@@ -56,6 +54,8 @@
         </div>
     </section>
     <!-- Promo Section End -->
+
+
 
 
     <!-- Machine Details Section Start -->
@@ -93,17 +93,11 @@
                         <!-- Image Gallery -->
                         <div class="machine-gallery">
                             @forelse ($images as $image)
-                                <a
-                                    href="{{ $image }}"
-                                    class="machine-gallery-item"
+                                <a href="{{ $image }}" class="machine-gallery-item"
                                     data-fancybox="machine-gallery"
-                                    aria-label="Преглед на снимка на ламинатор UNIVERSAL"
-                                >
-                                    <img
-                                        src="{{ $image }}"
-                                        alt="Ламинатор UNIVERSAL"
-                                        loading="{{ $loop->first ? 'eager' : 'lazy' }}"
-                                    >
+                                    aria-label="Преглед на снимка на ламинатор UNIVERSAL">
+                                    <img src="{{ $image }}" alt="Ламинатор UNIVERSAL"
+                                        loading="{{ $loop->first ? 'eager' : 'lazy' }}">
 
                                     <span class="machine-image-zoom">
                                         <i class="fa fa-search-plus"></i>
@@ -115,6 +109,21 @@
                                     <p>В момента няма налични снимки.</p>
                                 </div>
                             @endforelse
+                        </div>
+
+                        <div class="packaging-video">
+
+                            <video class="lazy-video" preload="none" playsinline controls
+                                poster="{{ asset('/assets/images/welcome/ee1a7c6b-6e64-46c3-a6b3-6ffb3a7dc2cf.jpeg') }}"
+                                aria-label="Видео от работата на индустриална машина">
+
+                                <source data-src="{{ asset('/assets/videos/laminator.mp4') }}" type="video/mp4">
+                            </video>
+
+                            <button type="button" class="packaging-video-play" aria-label="Пусни второто видео">
+                                <i class="fa fa-play"></i>
+                            </button>
+
                         </div>
 
 
@@ -496,7 +505,7 @@
 
     <!-- Fancybox -->
     <script>
-        document.addEventListener('DOMContentLoaded', function () {
+        document.addEventListener('DOMContentLoaded', function() {
             if (typeof Fancybox !== 'undefined') {
                 Fancybox.bind('[data-fancybox="machine-gallery"]', {});
             }

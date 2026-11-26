@@ -39,9 +39,4 @@
         <a class="nav-link" href="{{ route('machines') }}">Машини</a>
     </li>
 
-    <!-- Contact -->
-    <li class="nav-item">
-        <a class="nav-link" href="{{ route('contact') }}">Контакти</a>
-    </li>
-
 </ul>

@@ -5616,9 +5616,9 @@ section.promo-sec .breadcrumb-item+.breadcrumb-item:before {
 .process-card:after {
     content: "";
     width: 100%;
-    height: 30px;
+    height: 48px;
     top: 14px;
-    background: url(../images/plain.png) no-repeat 100%;
+    background: url(/assets/images/about/truc.png) no-repeat 100%;
     position: absolute;
     left: 50%;
     -webkit-transform: translateX(-50%);
@@ -9718,6 +9718,10 @@ form.form.checkout-form input[type=checkbox] {
     display: block !important;
 }
 
+ .cookies__modal {
+    display: none;
+ }
+
 @media (min-width: 480px) {
 
     .cookies__modal {
@@ -10460,11 +10464,12 @@ form.form.checkout-form input[type=checkbox] {
 
 .packaging-video {
     position: relative;
-    width: 100%;
     aspect-ratio: 16 / 9;
     overflow: hidden;
     border-radius: 30px;
     background: #111;
+    width: 95%;
+    margin: 20px auto;
 }
 
 .packaging-video video {
