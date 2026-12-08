@@ -327,7 +327,7 @@
                         <div class="d-flex ab-sm-ft align-items-center gap-4">
 
                             <img class="round img-fluid about-us-4"
-                                src="{{ asset('/assets/images/about/za-nas-4.jpg') }}"
+                                src="{{ asset('/assets/images/about/za-nas-5.jpg') }}"
                                 alt="Картонени кашони и кутии"
                                 loading="lazy">
 

@@ -7,14 +7,14 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="csrf-token" content="{{ csrf_token() }}">
-    <meta property="og:image" content="https://reluxtop.com/assets/images/welcome/2149128335.jpg?v<?= time() ?>">
+    <meta property="og:image" content="https://reluxtop.com/assets/images/welcome/2149128335.jpg?v={{ filemtime(public_path('assets/images/welcome/2149128335.jpg')) }}">
 
     @yield('SEO')
 
 
     <!-- Favicon -->
     <link rel="icon" sizes="180x180"
-        href="{{ asset('assets/images/favicon/favicon-yukon.png') }}?v={{ time() }}">
+        href="{{ asset('assets/images/favicon/favicon-yukon.png') }}?v={{ filemtime(public_path('assets/images/favicon/favicon-yukon.png')) }}">
     <!-- Fancybox CSS -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.css">
     <!-- Choices.js CSS -->
@@ -34,15 +34,15 @@
     <link rel="stylesheet"
         href="{{ asset('assets/css/style.css') }}?v={{ filemtime(public_path('assets/css/style.css')) }}">
     <!-- Main Shop CSS -->
-    <link rel="stylesheet" href="{{ asset('assets/css/shop.css') }}?v={{ time() }}">
+    <link rel="stylesheet" href="{{ asset('assets/css/shop.css') }}?v={{ filemtime(public_path('assets/css/shop.css')) }}">
     <!-- Main Template CSS -->
-    <link rel="stylesheet" href="{{ asset('assets/css/custom.css') }}?v={{ time() }}">
+    <link rel="stylesheet" href="{{ asset('assets/css/custom.css') }}?v={{ filemtime(public_path('assets/css/custom.css')) }}">
     <!-- Main Template CSS -->
-    <link rel="stylesheet" href="{{ asset('assets/css/catalog.css') }}?v={{ time() }}">
+    <link rel="stylesheet" href="{{ asset('assets/css/catalog.css') }}?v={{ filemtime(public_path('assets/css/catalog.css')) }}">
 
-    <link rel="stylesheet" href="{{ asset('assets/css/machines.css') }}?v={{ time() }}">
+    <link rel="stylesheet" href="{{ asset('assets/css/machines.css') }}?v={{ filemtime(public_path('assets/css/machines.css')) }}">
 
-    <link rel="stylesheet" href="{{ asset('assets/css/checkout.css') }}?v={{ time() }}">
+    <link rel="stylesheet" href="{{ asset('assets/css/checkout.css') }}?v={{ filemtime(public_path('assets/css/checkout.css')) }}">
 
     <link rel="stylesheet" href="https://unpkg.com/slim-select@4.6.2/dist/slimselect.css">
 
@@ -62,7 +62,7 @@
 
 
     <!-- jQuery -->
-    <script src="{{ asset('assets/js/jquery-3.7.1.min.js') }}?v={{ time() }}"></script>
+    <script src="{{ asset('assets/js/jquery-3.7.1.min.js') }}?v={{ filemtime(public_path('assets/js/jquery-3.7.1.min.js')) }}"></script>
 
 </head>
 
@@ -83,7 +83,7 @@
     <!-- Cookies Modal -->
     <div class="cookies__modal shadow">
 
-        <img class="cookies" src="{{ asset('assets/images/cookie.webp') }}" alt="Бисквитки">
+        <img class="cookies" src="{{ asset('assets/images/cookie.webp') }}?v={{ filemtime(public_path('assets/images/cookie.webp')) }}" alt="Бисквитки">
 
         <div>
             <p>
@@ -119,7 +119,7 @@
     </script>
 
     <!-- Bootstrap Datepicker -->
-    <script src="{{ asset('assets/js/bootstrap.bundle.min.js') }}?v={{ time() }}"></script>
+    <script src="{{ asset('assets/js/bootstrap.bundle.min.js') }}?v={{ filemtime(public_path('assets/js/bootstrap.bundle.min.js')) }}"></script>
 
 
     <!-- Choices.js -->
@@ -129,7 +129,7 @@
     <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
 
     <!-- Form JS -->
-    <script src="{{ asset('assets/js/custom-codes.js') }}?v={{ time() }}"></script>
+    <script src="{{ asset('assets/js/custom-codes.js') }}?v={{ filemtime(public_path('assets/js/custom-codes.js')) }}"></script>
 
 
     <!-- ======================================= -->
