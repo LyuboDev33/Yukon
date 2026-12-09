@@ -11,25 +11,25 @@ class FrontEndController extends Controller
     /** Return the welcome view */
     public function welcome()
     {
-        $products = Product::with([
-            'categories',
-            'attributeValues.type',
-        ])
-            ->latest()
-            ->take(8)
-            ->get();
+        // $products = Product::with([
+        //     'categories',
+        //     'attributeValues.type',
+        // ])
+        //     ->latest()
+        //     ->take(8)
+        //     ->get();
 
-        foreach ($products as $product) {
-            $brand = $product->attributeValues->first(
-                fn($attribute) => $attribute->type->name === 'Марка'
-            );
+        // foreach ($products as $product) {
+        //     $brand = $product->attributeValues->first(
+        //         fn($attribute) => $attribute->type->name === 'Марка'
+        //     );
 
-            $product->brand = $brand?->value;
-        }
+        //     $product->brand = $brand?->value;
+        // }
 
         return view('Frontend.welcome', [
             'brands'   => $this->brand1(),
-            'products' => $products,
+            // 'products' => $products,
         ]);
     }
 

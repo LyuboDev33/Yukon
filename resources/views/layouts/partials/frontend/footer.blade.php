@@ -7,7 +7,7 @@
 
       <div class="row footer-widgets">
          <div class="col-lg-4 col-sm-6 mb-5 mb-lg-0">
-            <div class="footer-widget about-footer">
+            <div class="footer-widget">
                <div class="f-logo">
                   <a href="{{ url('/') }}">
                      <x-logo  width="250"/>

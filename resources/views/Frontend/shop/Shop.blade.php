@@ -11,7 +11,6 @@
         <meta property="og:description" content="Кашони и опаковки от велпапе.">
         <meta property="og:url" content="{{ url()->current() }}">
         <meta name="twitter:card" content="summary_large_image">
-        <link href="/assets/css/tom-select.css" rel="stylesheet">
     @endsection
 
     <section class="catalog">
@@ -64,12 +63,13 @@
                     </div>
 
                     {{-- Desktop filters dropdown --}}
-                    <div class="catalog-dropdown" data-catalog-dropdown>
+                    <div class="catalog-dropdown gap-4" data-catalog-dropdown>
                         <button type="button" class="catalog-pill catalog-dropdown__trigger" aria-expanded="false"
                             aria-controls="catalogFiltersDropdown">
                             <i class="fa-solid fa-sliders"></i>
                             Филтри
                             <i class="fa-solid fa-chevron-down catalog-pill__chevron"></i>
+
                         </button>
 
                         <div class="catalog-dropdown__panel catalog-filters-panel" id="catalogFiltersDropdown" hidden>
@@ -78,9 +78,14 @@
                             </div>
 
                             @include('Frontend.shop.partials.catalog-filters')
+
                         </div>
 
+
                     </div>
+
+                                            <x-search-bar />
+
 
                     {{-- Mobile sidebar trigger --}}
                     <button type="button" class="catalog-pill catalog-pill--mobile" id="catalogSidebarOpen"

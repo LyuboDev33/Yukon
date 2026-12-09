@@ -11,7 +11,7 @@ use Illuminate\Http\Request;
 class AdminProductService
 {
     /**
-     * Apply product attribute and price filters.
+     * Apply product attribute, price, stock and search filters.
      */
     public static function filteredProducts(
         Builder $query,
@@ -21,6 +21,7 @@ class AdminProductService
             'page',
             'price-range',
             'stock',
+            'search',
         ]);
 
         foreach ($filters as $attributeTypeSlug => $attributeValueSlug) {
@@ -30,17 +31,11 @@ class AdminProductService
 
             $query->whereHas(
                 'attributeValues',
-                function ($query) use (
-                    $attributeTypeSlug,
-                    $attributeValueSlug
-                ) {
+                function ($query) use ($attributeTypeSlug, $attributeValueSlug) {
                     $query->where('slug', $attributeValueSlug)
-                        ->whereHas(
-                            'type',
-                            function ($query) use ($attributeTypeSlug) {
-                                $query->where('slug', $attributeTypeSlug);
-                            }
-                        );
+                        ->whereHas('type', function ($query) use ($attributeTypeSlug) {
+                            $query->where('slug', $attributeTypeSlug);
+                        });
                 }
             );
         }
@@ -60,12 +55,16 @@ class AdminProductService
             $query->where('stock', '<=', 0);
         }
 
+        if ($request->filled('search')) {
+            $query->where('products.name', 'LIKE', '%' . trim($request->search) . '%');
+        }
+
         return $query;
     }
 
     /**
      * Return the IDs of a category and all its descendants.
-     * 
+     *
      * @param Collection $category
      * @return array[]
      * Fetches categories once instead of querying children recursively.

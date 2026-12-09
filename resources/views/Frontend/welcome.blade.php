@@ -30,9 +30,10 @@
     <section class="slider-sec2 position-relative">
         <div class="hero-slider2">
             <div class="slide-item position-relative">
-                {{-- <div class="item-bg" style="background-image: url('/assets/images/welcome/slider1-boxes.jpg?v=<?= time() ?>');"></div> --}}
+                {{-- <div class="item-bg" style="background-image: url('/assets/images/welcome/slider1-boxes.jpg?v={{ filemtime(public_path('assets/images/welcome/slider1-boxes.jpg')) }}');"></div> --}}
                 <div class="item-bg"
-                    style="background-image: url('/assets/images/welcome/welcome-2.png?v=<?= time() ?>');"></div>
+                    style="background-image: url('/assets/images/welcome/welcome-2.png?v={{ filemtime(public_path('assets/images/welcome/welcome-2.png')) }}');">
+                </div>
 
                 <div class="slide-content">
                     <span class="sub-title h5">ЮКОН ООД • КЮСТЕНДИЛ • ОТ 1996 Г.</span>
@@ -49,7 +50,7 @@
                         </a>
                     </div>
                 </div>
-                {{-- <img src="/assets/images/slide-anim.png?v=<?= time() ?>" class="abs-img start-0 bottom-0 d-none d-sm-block"
+                {{-- <img src="/assets/images/slide-anim.png?v={{ filemtime(public_path('assets/images/slide-anim.png')) }}" class="abs-img start-0 bottom-0 d-none d-sm-block"
                     alt="Картонени опаковки от велпапе"> --}}
             </div>
         </div>
@@ -58,20 +59,23 @@
 
     <!-- About Section Start -->
     <section id="za-nas" class="about-sec2 overflow-hidden">
-        {{-- <img src="/assets/images/container.png?v=<?= time() ?>" alt="container" class="position-absolute top-0"> --}}
+        {{-- <img src="/assets/images/container.png?v={{ filemtime(public_path('assets/images/container.png')) }}" alt="container" class="position-absolute top-0"> --}}
         <div class="container">
             <div class="row align-items-end">
                 <div class="col-xl-6 col-sm-8 ms-sm-auto align-self-start main-page-boxes">
                     <div class="about-media-box position-relative">
                         <div class="ab-main-img">
-                            <img src="/assets/images/about-m.jpg?v=<?= time() ?>" class="img-fluid" alt="">
+                            <img src="/assets/images/about-m.jpg?v={{ filemtime(public_path('assets/images/about-m.jpg')) }}"
+                                class="img-fluid" alt="">
                             <div class="experien-stat">
                                 <p class="text-info m-0"> <span class="purecounter" data-purecounter-end="30">30</span>+
                                     години
                                     опит</p>
                             </div>
                             <div class="about-sm">
-                                <img class="img-fluid" src="/assets/images/about-m2.png?v=<?= time() ?>" alt="">
+                                <img class="img-fluid"
+                                    src="/assets/images/about-m2.png?v={{ filemtime(public_path('assets/images/about-m2.png')) }}"
+                                    alt="">
                             </div>
                         </div>
                     </div>
@@ -89,7 +93,7 @@
                             <li>Професионално отношение и опит</li>
                         </ul>
                         <div class="d-sm-flex align-items-center about-cta gap-5">
-                            <a href="#za-nas" class="btn btn-primary">Повече за нас <i
+                            <a href="{{ route('about') }}" class="btn btn-primary">Повече за нас <i
                                     class="fa fa-arrow-right"></i><span style="top: 267.45px; left: 119.6px;"></span>
                             </a>
 
@@ -105,14 +109,17 @@
                     </div>
                     <div class="about-footer d-sm-flex align-items-center gap-5 bg-shade round mt-5">
                         <div class="af-item d-flex align-items-start gap-4">
-                            <img src="/assets/images/af-1.png?v=<?= time() ?>" alt="transform">
+                            {{-- <img src="/assets/images/af-1.jpg?v={{ filemtime(public_path('/assets/images/af-1.jpg')) }}" alt="transform"> --}}
                             <div class="af-info">
                                 <h3 class="h5">Практични опаковки</h3>
                                 <p>Опаковки за надеждна защита и удобно транспортиране на продукти.</p>
                             </div>
                         </div>
+                        <img src="/assets/images/af-1.jpg?v={{ filemtime(public_path('/assets/images/af-1.jpg')) }}"
+                            alt="transform">
+
                         <div class="af-item d-flex align-items-start gap-4">
-                            <img src="/assets/images/af-2.png?v=<?= time() ?>" alt="transform">
+                            {{-- <img src="/assets/images/af-2.png?v={{ filemtime(public_path('assets/images/af-2.png')) }}" alt="transform"> --}}
                             <div class="af-info">
                                 <h3 class="h5">Индивидуален подход</h3>
                                 <p>Опаковки за надеждна защита и удобно транспортиране на продукти.</p>
@@ -131,103 +138,121 @@
 
             <div class="text-slide-wrap">
                 <div class="text-item">
-                    <img src="/assets/images/star-1.webp?v=<?= time() ?>" alt="">
+                    <img src="/assets/images/star-1.webp?v={{ filemtime(public_path('assets/images/star-1.webp')) }}"
+                        alt="">
                     <h3 class="display-1">Кашони</h3>
                 </div>
                 <div class="text-item">
-                    <img src="/assets/images/star-1.webp?v=<?= time() ?>" alt="">
+                    <img src="/assets/images/star-1.webp?v={{ filemtime(public_path('assets/images/star-1.webp')) }}"
+                        alt="">
                     <h3 class="display-1">Велпапе</h3>
                 </div>
                 <div class="text-item">
-                    <img src="/assets/images/star-1.webp?v=<?= time() ?>" alt="">
+                    <img src="/assets/images/star-1.webp?v={{ filemtime(public_path('assets/images/star-1.webp')) }}"
+                        alt="">
                     <h3 class="display-1">Опаковки</h3>
                 </div>
                 <div class="text-item">
-                    <img src="/assets/images/star-1.webp?v=<?= time() ?>" alt="">
+                    <img src="/assets/images/star-1.webp?v={{ filemtime(public_path('assets/images/star-1.webp')) }}"
+                        alt="">
                     <h3 class="display-1">Транспортни кашони</h3>
                 </div>
                 <div class="text-item">
-                    <img src="/assets/images/star-1.webp?v=<?= time() ?>" alt="">
+                    <img src="/assets/images/star-1.webp?v={{ filemtime(public_path('assets/images/star-1.webp')) }}"
+                        alt="">
                     <h3 class="display-1">Производство</h3>
                 </div>
 
                 <div class="text-item">
-                    <img src="/assets/images/star-1.webp?v=<?= time() ?>" alt="">
+                    <img src="/assets/images/star-1.webp?v={{ filemtime(public_path('assets/images/star-1.webp')) }}"
+                        alt="">
                     <h3 class="display-1">Кашони</h3>
                 </div>
                 <div class="text-item">
-                    <img src="/assets/images/star-1.webp?v=<?= time() ?>" alt="">
+                    <img src="/assets/images/star-1.webp?v={{ filemtime(public_path('assets/images/star-1.webp')) }}"
+                        alt="">
                     <h3 class="display-1">Велпапе</h3>
                 </div>
                 <div class="text-item">
-                    <img src="/assets/images/star-1.webp?v=<?= time() ?>" alt="">
+                    <img src="/assets/images/star-1.webp?v={{ filemtime(public_path('assets/images/star-1.webp')) }}"
+                        alt="">
                     <h3 class="display-1">Опаковки</h3>
                 </div>
                 <div class="text-item">
-                    <img src="/assets/images/star-1.webp?v=<?= time() ?>" alt="">
+                    <img src="/assets/images/star-1.webp?v={{ filemtime(public_path('assets/images/star-1.webp')) }}"
+                        alt="">
                     <h3 class="display-1">Транспортни кашони</h3>
                 </div>
                 <div class="text-item">
-                    <img src="/assets/images/star-1.webp?v=<?= time() ?>" alt="">
+                    <img src="/assets/images/star-1.webp?v={{ filemtime(public_path('assets/images/star-1.webp')) }}"
+                        alt="">
                     <h3 class="display-1">Производство</h3>
                 </div>
             </div>
 
             <div class="text-slide-wrap" aria-hidden="true">
                 <div class="text-item">
-                    <img src="/assets/images/star-1.webp?v=<?= time() ?>" alt="">
+                    <img src="/assets/images/star-1.webp?v={{ filemtime(public_path('assets/images/star-1.webp')) }}"
+                        alt="">
                     <h3 class="display-1">Кашони</h3>
                 </div>
                 <div class="text-item">
-                    <img src="/assets/images/star-1.webp?v=<?= time() ?>" alt="">
+                    <img src="/assets/images/star-1.webp?v={{ filemtime(public_path('assets/images/star-1.webp')) }}"
+                        alt="">
                     <h3 class="display-1">Велпапе</h3>
                 </div>
                 <div class="text-item">
-                    <img src="/assets/images/star-1.webp?v=<?= time() ?>" alt="">
+                    <img src="/assets/images/star-1.webp?v={{ filemtime(public_path('assets/images/star-1.webp')) }}"
+                        alt="">
                     <h3 class="display-1">Опаковки</h3>
                 </div>
                 <div class="text-item">
-                    <img src="/assets/images/star-1.webp?v=<?= time() ?>" alt="">
+                    <img src="/assets/images/star-1.webp?v={{ filemtime(public_path('assets/images/star-1.webp')) }}"
+                        alt="">
                     <h3 class="display-1">Транспортни кашони</h3>
                 </div>
                 <div class="text-item">
-                    <img src="/assets/images/star-1.webp?v=<?= time() ?>" alt="">
+                    <img src="/assets/images/star-1.webp?v={{ filemtime(public_path('assets/images/star-1.webp')) }}"
+                        alt="">
                     <h3 class="display-1">Производство</h3>
                 </div>
 
-                <img src="/assets/images/star-1.webp?v=<?= time() ?>" alt="">
-                <h3 class="display-1">Кашони</h3>
-
                 <div class="text-item">
-                    <img src="/assets/images/star-1.webp?v=<?= time() ?>" alt="">
+                    <img src="/assets/images/star-1.webp?v={{ filemtime(public_path('assets/images/star-1.webp')) }}"
+                        alt="">
+                    <h3 class="display-1">Кашони</h3>
+                </div>
+                <div class="text-item">
+                    <img src="/assets/images/star-1.webp?v={{ filemtime(public_path('assets/images/star-1.webp')) }}"
+                        alt="">
                     <h3 class="display-1">Велпапе</h3>
                 </div>
                 <div class="text-item">
-                    <img src="/assets/images/star-1.webp?v=<?= time() ?>" alt="">
+                    <img src="/assets/images/star-1.webp?v={{ filemtime(public_path('assets/images/star-1.webp')) }}"
+                        alt="">
                     <h3 class="display-1">Опаковки</h3>
                 </div>
                 <div class="text-item">
-                    <img src="/assets/images/star-1.webp?v=<?= time() ?>" alt="">
+                    <img src="/assets/images/star-1.webp?v={{ filemtime(public_path('assets/images/star-1.webp')) }}"
+                        alt="">
                     <h3 class="display-1">Транспортни кашони</h3>
                 </div>
                 <div class="text-item">
-                    <img src="/assets/images/star-1.webp?v=<?= time() ?>" alt="">
+                    <img src="/assets/images/star-1.webp?v={{ filemtime(public_path('assets/images/star-1.webp')) }}"
+                        alt="">
                     <h3 class="display-1">Производство</h3>
                 </div>
             </div>
 
         </div>
-
     </div>
-    </div>
-
 
 
 
     <section id="produkti" class="services-sec2 sec-padding overflow-hidden bg-cover jarallax" data-jarallax
         data-speed=".2">
-        <img src="/assets/images/service2-bg.jpg?v=<?= time() ?>" alt="Фон на секцията с продукти"
-            class="jarallax-img">
+        <img src="/assets/images/service2-bg.jpg?v={{ filemtime(public_path('assets/images/service2-bg.jpg')) }}"
+            alt="Фон на секцията с продукти" class="jarallax-img">
         <div class="container ct-container p-0">
             <div class="row align-items-center serv-header">
                 <div class="col-lg-8">
@@ -254,13 +279,14 @@
                                 <li class="splide__slide">
                                     <div class="service-card2 round bg-info">
                                         <div class="serv-thumb"
-                                            style="background-image: url('/assets/images/welcome/serv-s1.png?v=<?= time() ?>');">
+                                            style="background-image: url('/assets/images/welcome/serv-s1.png?v={{ filemtime(public_path('assets/images/welcome/serv-s1.png')) }}');">
                                             <span class="icon round-2">
-                                                {{-- <img src="/assets/images/icons/bus.png?v=<?= time() ?>"
+                                                {{-- <img src="/assets/images/icons/bus.png?v={{ filemtime(public_path('assets/images/icons/bus.png')) }}"
                                                     alt=""> --}}
                                             </span>
                                         </div>
-                                        <h3 class="display-4"><a href="{{ route('contact') }}">Транспортни опаковки</a></h3>
+                                        <h3 class="display-4"><a href="{{ route('contact') }}">Транспортни
+                                                опаковки</a></h3>
                                         <p>Здрави кашони от велпапе за опаковане, съхранение и транспортиране на
                                             различни стоки.</p>
                                         <div class="service-footer border-top"><a class="custom-btn"
@@ -271,13 +297,14 @@
                                 <li class="splide__slide">
                                     <div class="service-card2 round bg-info">
                                         <div class="serv-thumb"
-                                            style="background-image: url('/assets/images/welcome/serv-s2.png?v=<?= time() ?>');">
+                                            style="background-image: url('/assets/images/welcome/serv-s2.png?v={{ filemtime(public_path('assets/images/welcome/serv-s2.png')) }}');">
                                             <span class="icon round-2">
                                                 {{-- <img src="/assets/images/icons/bus-gear.png"
                                                     alt=""> --}}
                                             </span>
                                         </div>
-                                        <h3 class="display-4"><a href="{{ route('contact') }}">Щанцови опаковки</a></h3>
+                                        <h3 class="display-4"><a href="{{ route('contact') }}">Щанцови опаковки</a>
+                                        </h3>
                                         <p>Опаковки с индивидуална форма и конструкция, съобразени с продукта и
                                             предназначението му.</p>
                                         <div class="service-footer border-top"><a class="custom-btn"
@@ -288,12 +315,13 @@
                                 <li class="splide__slide">
                                     <div class="service-card2 round bg-info">
                                         <div class="serv-thumb"
-                                            style="background-image: url('/assets/images/welcome/serv-s3.jpg?v=<?= time() ?>');">
+                                            style="background-image: url('/assets/images/welcome/serv-s3.jpg?v={{ filemtime(public_path('assets/images/welcome/serv-s3.jpg')) }}');">
                                             <span class="icon round-2">
                                                 {{-- <img src="/assets/images/icons/plane-lg.png" alt=""> --}}
                                             </span>
                                         </div>
-                                        <h3 class="display-4"><a href="{{ route('contact') }}">Каширани опаковки</a></h3>
+                                        <h3 class="display-4"><a href="{{ route('contact') }}">Каширани опаковки</a>
+                                        </h3>
                                         <p>Опаковки с възможност за качествено графично оформление и ефектно представяне
                                             на продукта.</p>
                                         <div class="service-footer border-top"><a class="custom-btn"
@@ -304,12 +332,13 @@
                                 <li class="splide__slide">
                                     <div class="service-card2 round bg-info">
                                         <div class="serv-thumb"
-                                            style="background-image: url('/assets/images/welcome/displei.webp?v=<?= time() ?>');">
+                                            style="background-image: url('/assets/images/welcome/displei.webp?v={{ filemtime(public_path('assets/images/welcome/displei.webp')) }}');">
                                             <span class="icon round-2">
                                                 {{-- <img src="/assets/images/icons/road.png" alt=""> --}}
                                             </span>
                                         </div>
-                                        <h3 class="display-4"><a href="{{ route('contact') }}">Рекламни дисплеи</a></h3>
+                                        <h3 class="display-4"><a href="{{ route('contact') }}">Рекламни дисплеи</a>
+                                        </h3>
                                         <p>Картонени дисплеи за подредба и представяне на продукти в търговски обекти и
                                             промоционални зони.</p>
                                         <div class="service-footer border-top"><a class="custom-btn"
@@ -320,12 +349,13 @@
                                 <li class="splide__slide">
                                     <div class="service-card2 round bg-info">
                                         <div class="serv-thumb"
-                                            style="background-image: url('/assets/images/welcome/separator.jpg?v=<?= time() ?>');">
+                                            style="background-image: url('/assets/images/welcome/separator.jpg?v={{ filemtime(public_path('assets/images/welcome/separator.jpg')) }}');">
                                             <span class="icon round-2">
                                                 {{-- <img src="/assets/images/icons/bus.png" alt=""> --}}
                                             </span>
                                         </div>
-                                        <h3 class="display-4"><a href="{{ route('contact') }}">Сепаратори и решетки</a></h3>
+                                        <h3 class="display-4"><a href="{{ route('contact') }}">Сепаратори и
+                                                решетки</a></h3>
                                         <p>Вътрешни разделители, решетки и обложки за по-добро подреждане и защита на
                                             изделията.</p>
                                         <div class="service-footer border-top">
@@ -341,12 +371,13 @@
                                 <li class="splide__slide">
                                     <div class="service-card2 round bg-info">
                                         <div class="serv-thumb"
-                                            style="background-image: url('/assets/images/welcome/pizzi-i-torti.jpg?v=<?= time() ?>');">
+                                            style="background-image: url('/assets/images/welcome/pizzi-i-torti.jpg?v={{ filemtime(public_path('assets/images/welcome/pizzi-i-torti.jpg')) }}');">
                                             <span class="icon round-2">
                                                 {{-- <img src="/assets/images/icons/bus-gear.png"  alt=""> --}}
                                             </span>
                                         </div>
-                                        <h3 class="display-4"><a href="{{ route('contact') }}">Подложки за пици и торти</a></h3>
+                                        <h3 class="display-4"><a href="{{ route('contact') }}">Подложки за пици и
+                                                торти</a></h3>
                                         <p>Картонени подложки за пици, торти и сладкарски изделия, подходящи за
                                             практично обслужване.</p>
                                         <div class="service-footer border-top"><a class="custom-btn"
@@ -367,8 +398,7 @@
 
 
     <!-- Choose Section Start -->
-    <section class="choose-sec2 bg-cover sec-padding"
-        style="background-image: url('images/choose-bg.png?v=<?= time() ?>');">
+    <section class="choose-sec2 bg-cover sec-padding">
         <div class="container">
             <div class="sec-intro mx-auto text-center">
                 <span class="sub-title2 fadeInUp">Защо да изберете ЮКОН</span>
@@ -378,33 +408,37 @@
                 <div class="col-lg-3 col-sm-6">
                     <div class="single-choose fadeInUp">
                         <h3 class="display-6 fw-bold">Опит от 1996 г.</h3><span class="icon bg-primary"><img
-                                src="/assets/images/icons/water.svg?v=<?= time() ?>" alt="Опит"></span>
+                                src="/assets/images/welcome/30years.png" alt="Опит"></span>
                     </div>
                     <div class="single-choose fadeInUp">
                         <h3 class="display-6 fw-bold">Разнообразие от опаковки</h3><span class="icon bg-primary"><img
-                                src="/assets/images/icons/air-heat.svg?v=<?= time() ?>" alt="Видове опаковки"></span>
+                                src="/assets/images/welcome/vidove-opakovki.png" alt="Видове опаковки"></span>
                     </div>
                     <div class="single-choose fadeInUp">
                         <h3 class="display-6 fw-bold">Практични решения</h3><span class="icon bg-primary"><img
-                                src="/assets/images/icons/fan.svg?v=<?= time() ?>" alt="Практични решения"></span>
+                                src="/assets/images/welcome/praktichni-resheniya.png?v={{ filemtime(public_path('assets/images/welcome/praktichni-resheniya.png')) }}"
+                                alt="Практични решения"></span>
                     </div>
                 </div>
                 <div class="col-lg-6 d-sm-none d-lg-block">
-                    <div class="choose-media"><img src="/assets/images/choose-main.png?v=<?= time() ?>"
+                    <div class="choose-media"><img
+                            src="/assets/images/choose-main.png?v={{ filemtime(public_path('assets/images/choose-main.png')) }}"
                             alt="Производство на кашони и опаковки от велпапе" class="img-fluid"></div>
                 </div>
                 <div class="col-lg-3 col-sm-6 reverse-choose">
                     <div class="single-choose fadeInUp">
                         <h3 class="display-6 fw-bold">Подход към клиента</h3><span class="icon bg-primary"><img
-                                src="/assets/images/icons/celling.svg?v=<?= time() ?>" alt="Обслужване"></span>
+                                src="/assets/images/welcome/podhod.png?v={{ filemtime(public_path('assets/images/welcome/podhod.png')) }}"
+                                alt="Обслужване"></span>
                     </div>
                     <div class="single-choose fadeInUp">
                         <h3 class="display-6 fw-bold">Защита при транспорт</h3><span class="icon bg-primary"><img
-                                src="/assets/images/icons/ac-cond.svg?v=<?= time() ?>" alt="Защита"></span>
+                                src="/assets/images/welcome/transport.png?v={{ filemtime(public_path('assets/images/welcome/transport.png')) }}"
+                                alt="Защита"></span>
                     </div>
                     <div class="single-choose fadeInUp">
                         <h3 class="display-6 fw-bold">Решения по заявка</h3><span class="icon bg-primary"><img
-                                src="/assets/images/icons/floor-heat.svg?v=<?= time() ?>"
+                                src="/assets/images/welcome/resheniya.png?v={{ filemtime(public_path('assets/images/welcome/resheniya.png')) }}"
                                 alt="Изработка по заявка"></span>
                     </div>
                 </div>
@@ -415,7 +449,7 @@
 
     <!-- Materials Section Start -->
     {{-- <section id="materiali" class="video-sec2 sec-padding jarallax" data-jarallax data-speed=".2">
-        <div class="parallax-overly"><img src="/assets/images/serv-bg2.jpg?v=<?= time() ?>" alt="Велпапе и материали за опаковки"
+        <div class="parallax-overly"><img src="/assets/images/serv-bg2.jpg?v={{ filemtime(public_path('assets/images/serv-bg2.jpg')) }}" alt="Велпапе и материали за опаковки"
                 class="jarallax-img"></div>
         <div class="container">
             <div class="row align-items-start">
@@ -584,7 +618,7 @@
                             <div class="operation-content">
 
                                 <div class="operation-thumb">
-                                    <img src="{{ asset('assets/images/tab-main2.jpg') }}" class="img-fluid"
+                                    <img src="{{ asset('/assets/images/welcome/tab-main2.jpg') }}" class="img-fluid"
                                         alt="Щанцови и каширани картонени опаковки">
                                 </div>
 
@@ -690,7 +724,7 @@
 
     <!-- FAQ Section Start -->
     <section id="kontakti" class="faq-sec overflow-hidden sec-padding position-relative">
-        {{-- <img src="/assets/images/red-container.png?v=<?= time() ?>" alt="container" class="anim-img right-top moveXS"> --}}
+        {{-- <img src="/assets/images/red-container.png?v={{ filemtime(public_path('assets/images/red-container.png')) }}" alt="container" class="anim-img right-top moveXS"> --}}
         <div class="container">
             <div class="sec-intro mx-auto text-center">
                 <span class="sub-title2 fadeInUp">Често задавани въпроси</span>
@@ -804,13 +838,13 @@
                 <div class="col-xl-4 col-md-6 fadeInUp" data-delay=".2">
                     <article class="blog-entry2 bg-info round">
                         <div class="blog-thumb"><a href="#materiali"><img
-                                    src="/assets/images/welcome/purva-products.jpg?v=<?= time() ?>"
+                                    src="/assets/images/welcome/purva-products.jpg?v={{ filemtime(public_path('assets/images/welcome/purva-products.jpg')) }}"
                                     alt="Видове велпапе за кашони и опаковки" class="img-fluid"></a></div>
                         <div class="blog-inner">
                             <div class="blog-meta d-flex gap-4">
                                 {{-- <span><i class="fa-regular fa-lightbulb"></i>
                                     Материали</span> --}}
-                                </div>
+                            </div>
                             <h3 class="display-4"><a href="#materiali">Видове велпапе и приложение</a></h3>
                             <div class="blog-footer border-top"><a href="#materiali" class="link-btn">Научете повече
                                     <i class="fa-solid fa-circle-arrow-right"></i></a></div>
@@ -820,13 +854,13 @@
                 <div class="col-xl-4 col-md-6 fadeInUp" data-delay=".4">
                     <article class="blog-entry2 bg-info round">
                         <div class="blog-thumb"><a href="#produkti"><img
-                                    src="/assets/images/welcome/vtora-products.jpg?v=<?= time() ?>" alt="Транспортни картонени кашони"
-                                    class="img-fluid"></a></div>
+                                    src="/assets/images/welcome/vtora-products.jpg?v={{ filemtime(public_path('assets/images/welcome/vtora-products.jpg')) }}"
+                                    alt="Транспортни картонени кашони" class="img-fluid"></a></div>
                         <div class="blog-inner">
                             <div class="blog-meta d-flex gap-4">
                                 {{-- <span><i class="fa-regular fa-box"></i>
                                     Продукти</span> --}}
-                                </div>
+                            </div>
                             <h3 class="display-4"><a href="#produkti">Как да изберете транспортен кашон</a></h3>
                             <div class="blog-footer border-top"><a href="#produkti" class="link-btn">Разгледайте
                                     продуктите <i class="fa-solid fa-circle-arrow-right"></i></a></div>
@@ -836,15 +870,17 @@
                 <div class="col-xl-4 col-md-6 fadeInUp" data-delay=".6">
                     <article class="blog-entry2 bg-info round">
                         <div class="blog-thumb"><a href="{{ route('contact') }}"><img
-                                    src="/assets/images/welcome/treta-products.jpg?v=<?= time() ?>" alt="Опаковки от велпапе по заявка"
-                                    class="img-fluid"></a></div>
+                                    src="/assets/images/welcome/treta-products.jpg?v={{ filemtime(public_path('assets/images/welcome/treta-products.jpg')) }}"
+                                    alt="Опаковки от велпапе по заявка" class="img-fluid"></a></div>
                         <div class="blog-inner">
                             <div class="blog-meta d-flex gap-4">
                                 {{-- <span><i class="fa-regular fa-comments"></i>
                                     Запитвания</span> --}}
-                                </div>
-                            <h3 class="display-4"><a href="{{ route('contact') }}">Нуждаете се от опаковки за ваш продукт?</a></h3>
-                            <div class="blog-footer border-top"><a href="{{ route('contact') }}" class="link-btn">Обсъдете нуждите
+                            </div>
+                            <h3 class="display-4"><a href="{{ route('contact') }}">Нуждаете се от опаковки за ваш
+                                    продукт?</a></h3>
+                            <div class="blog-footer border-top"><a href="{{ route('contact') }}"
+                                    class="link-btn">Обсъдете нуждите
                                     си <i class="fa-solid fa-circle-arrow-right"></i></a></div>
                         </div>
                     </article>
@@ -916,9 +952,6 @@
                 });
             }
         }
-
-
-      
     </script>
 
 </x-frontend>

@@ -44,6 +44,9 @@
 
     <link rel="stylesheet" href="{{ asset('assets/css/checkout.css') }}?v={{ filemtime(public_path('assets/css/checkout.css')) }}">
 
+    {{-- <link href="/assets/css/tom-select.css?v={{ filemtime(public_path('assets/css/tom-select.css')) }}" rel="stylesheet"> --}}
+
+
     <link rel="stylesheet" href="https://unpkg.com/slim-select@4.6.2/dist/slimselect.css">
 
     <script src="https://unpkg.com/slim-select@4.6.2/dist/slimselect.js"></script>

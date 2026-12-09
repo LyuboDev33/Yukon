@@ -38,13 +38,6 @@ class ShopController extends Controller
             ->paginate(15)
             ->withQueryString();
 
-        foreach ($products as $product) {
-            $brand = $product->attributeValues->first(
-                fn($attribute) => $attribute->type?->name === 'Марка'
-            );
-
-            $product->brand = $brand?->value;
-        }
 
         return view('Frontend.shop.Shop', [
             'products' => $products,
