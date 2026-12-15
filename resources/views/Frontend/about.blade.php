@@ -1,4 +1,3 @@
-
 <x-frontend>
 
     @section('SEO')
@@ -31,8 +30,6 @@
         <meta name="author" content="ЮКОН ООД">
         <meta name="application-name" content="ЮКОН ООД">
         <meta name="theme-color" content="#f59e0b">
-
-
     @endsection
 
 
@@ -78,10 +75,8 @@
 
                     <div class="about-thumb me-lg-4">
 
-                        <img class="img-fluid"
-                            src="{{ asset('/assets/images/about/za-nas-3.jpg') }}"
-                            alt="ЮКОН ООД – производство на кашони и опаковки от велпапе"
-                            loading="lazy">
+                        <img class="img-fluid" src="{{ asset('/assets/images/about/za-nas-3.jpg') }}"
+                            alt="ЮКОН ООД – производство на кашони и опаковки от велпапе" loading="lazy">
 
                         <h2 class="display-2">
                             Производство на кашони и опаковки от велпапе
@@ -107,9 +102,8 @@
                                 <h3 class="display-5">Основана през</h3>
 
                                 <div class="d-flex align-items-center justify-content-between border-bottom">
-                                    <img src="{{ asset('/assets/images/icons/time.svg') }}"
-                                        alt="Година на основаване"
-                                        loading="lazy">
+                                    <img height="45" src="{{ asset('/assets/images/about/about-created.png') }}"
+                                        alt="Година на основаване" loading="lazy">
 
                                     <span class="display-1">1996г.</span>
                                 </div>
@@ -128,8 +122,7 @@
                                 <h3 class="display-5">Местоположение</h3>
 
                                 <div class="d-flex align-items-center justify-content-between border-bottom">
-                                    <img src="{{ asset('/assets/images/icons/location.svg') }}"
-                                        alt="Местоположение"
+                                    <img src="{{ asset('/assets/images/icons/location.svg') }}" alt="Местоположение"
                                         loading="lazy">
 
                                     <span class="h4 mb-0">Кюстендил</span>
@@ -149,9 +142,9 @@
                                 <h3 class="display-5">Нашите клиенти</h3>
 
                                 <div class="d-flex align-items-center justify-content-between border-bottom">
-                                    <img src="{{ asset('/assets/images/icons/employee.svg') }}"
-                                        alt="Нашите клиенти"
-                                        loading="lazy">
+                                    <img height="40" class="bg-white rounded-3"
+                                        src="{{ asset('/assets/images/about/about-our-clients.png') }}"
+                                        alt="Нашите клиенти" loading="lazy">
 
                                     <span class="h4 mb-0">Бизнеси</span>
                                 </div>
@@ -170,9 +163,8 @@
                                 <h3 class="display-5">Нашата специализация</h3>
 
                                 <div class="d-flex align-items-center justify-content-between border-bottom">
-                                    <img src="{{ asset('/assets/images/icons/revenue.svg') }}"
-                                        alt="Опаковки от велпапе"
-                                        loading="lazy">
+                                    <img height="45" src="{{ asset('/assets/images/about/about-about.png') }}"
+                                        alt="Опаковки от велпапе" loading="lazy">
 
                                     <span class="h4 mb-0">Велпапе</span>
                                 </div>
@@ -227,8 +219,7 @@
 
                     <div class="process-thumb rounded-circle d-flex align-items-center justify-content-center">
                         <img src="{{ asset('/assets/images/about/kashoni-1.jpg') }}"
-                            alt="Обсъждане на нуждите от опаковки"
-                            loading="lazy">
+                            alt="Обсъждане на нуждите от опаковки" loading="lazy">
                     </div>
 
                     <h3 class="display-4">
@@ -250,8 +241,7 @@
 
                     <div class="process-thumb rounded-circle d-flex align-items-center justify-content-center">
                         <img src="{{ asset('/assets/images/about/kashoni-2.jpg') }}"
-                            alt="Избор на материали и опаковки"
-                            loading="lazy">
+                            alt="Избор на материали и опаковки" loading="lazy">
                     </div>
 
                     <h3 class="display-4">
@@ -273,8 +263,7 @@
 
                     <div class="process-thumb rounded-circle d-flex align-items-center justify-content-center">
                         <img src="{{ asset('/assets/images/about/kashoni-3.jpg') }}"
-                            alt="Производство на кашони и опаковки"
-                            loading="lazy">
+                            alt="Производство на кашони и опаковки" loading="lazy">
                     </div>
 
                     <h3 class="display-4">
@@ -309,10 +298,8 @@
 
                         <div class="feat-img position-relative">
 
-                            <img src="{{ asset('/assets/images/za-nas-2.jpg') }}"
-                                class="img-fluid round"
-                                alt="ЮКОН ООД – производство на опаковки"
-                                loading="lazy">
+                            <img src="{{ asset('/assets/images/za-nas-2.jpg') }}" class="img-fluid round"
+                                alt="ЮКОН ООД – производство на опаковки" loading="lazy">
 
                             <div class="experien-stat">
 
@@ -327,13 +314,11 @@
                         <div class="d-flex ab-sm-ft align-items-center gap-4">
 
                             <img class="round img-fluid about-us-4"
-                                src="{{ asset('/assets/images/about/za-nas-5.jpg') }}"
-                                alt="Картонени кашони и кутии"
+                                src="{{ asset('/assets/images/about/za-nas-5.jpg') }}" alt="Картонени кашони и кутии"
                                 loading="lazy">
 
                             <img class="img-fluid custom-image-shape"
-                                src="{{ asset('/assets/images/about/krug.jpg') }}"
-                                alt="Опаковки от велпапе"
+                                src="{{ asset('/assets/images/about/krug.jpg') }}" alt="Опаковки от велпапе"
                                 loading="lazy">
 
                         </div>
@@ -372,39 +357,24 @@
                         <ul class="nav nav-tabs" id="myTab" role="tablist">
 
                             <li class="nav-item" role="presentation">
-                                <button class="nav-link active"
-                                    id="mission-tab"
-                                    data-bs-toggle="tab"
-                                    data-bs-target="#mission"
-                                    type="button"
-                                    role="tab"
-                                    aria-controls="mission"
+                                <button class="nav-link active" id="mission-tab" data-bs-toggle="tab"
+                                    data-bs-target="#mission" type="button" role="tab" aria-controls="mission"
                                     aria-selected="true">
                                     Нашата мисия
                                 </button>
                             </li>
 
                             <li class="nav-item" role="presentation">
-                                <button class="nav-link"
-                                    id="vission-tab"
-                                    data-bs-toggle="tab"
-                                    data-bs-target="#vission"
-                                    type="button"
-                                    role="tab"
-                                    aria-controls="vission"
+                                <button class="nav-link" id="vission-tab" data-bs-toggle="tab"
+                                    data-bs-target="#vission" type="button" role="tab" aria-controls="vission"
                                     aria-selected="false">
                                     Защо нас?
                                 </button>
                             </li>
 
                             <li class="nav-item" role="presentation">
-                                <button class="nav-link"
-                                    id="history-tab"
-                                    data-bs-toggle="tab"
-                                    data-bs-target="#history"
-                                    type="button"
-                                    role="tab"
-                                    aria-controls="history"
+                                <button class="nav-link" id="history-tab" data-bs-toggle="tab"
+                                    data-bs-target="#history" type="button" role="tab" aria-controls="history"
                                     aria-selected="false">
                                     Нашият опит
                                 </button>
@@ -414,54 +384,39 @@
 
                         <div class="tab-content" id="myTabContent">
 
-                            <div class="tab-pane fade show active"
-                                id="mission"
-                                role="tabpanel"
+                            <!-- Нашата мисия -->
+                            <div class="tab-pane fade show active" id="mission" role="tabpanel"
                                 aria-labelledby="mission-tab">
 
                                 <div class="d-sm-flex gap-4 mb-3">
 
                                     <div class="tab-txt">
 
-                                        <p>
-                                            Нашата цел е да произвеждаме
-                                            качествени и функционални опаковки
-                                            от велпапе, съобразени с индивидуалните
-                                            нужди на всеки клиент.
+                                        <p class="mb-3">
+                                            Нашата мисия е да създаваме <strong>качествени, функционални
+                                                и надеждни опаковки от велпапе</strong>, съобразени с индивидуалните
+                                            потребности и изисквания на всеки клиент.
                                         </p>
 
-                                        <p>
-                                            Стремим се да предлагаме подходящи
-                                            решения за съхранение, транспортиране
-                                            и представяне на различни продукти.
+                                        <p class="mb-3">
+                                            Стремим се да предлагаме <strong>практични и ефективни решения</strong>
+                                            за съхранение, транспортиране и представяне на различни продукти,
+                                            като съчетаваме качество, прецизност в изработката и отговорно
+                                            отношение към всеки детайл.
                                         </p>
 
-                                    </div>
-
-                                </div>
-
-                            </div>
-
-                            <div class="tab-pane fade"
-                                id="vission"
-                                role="tabpanel"
-                                aria-labelledby="vission-tab">
-
-                                <div class="d-sm-flex gap-4 mb-3">
-
-                                    <div class="tab-txt">
-
-                                        <p>
-                                            Избирайки ЮКОН ООД, Вие се доверявате
-                                            на надежден партньор, на когото
-                                            можете да разчитате за добре
-                                            свършена работа.
+                                        <p class="mb-3">
+                                            Вярваме, че добрата опаковка е не просто средство за защита
+                                            на продукта, а <strong>важна част от неговата стойност, търговски
+                                                облик и успешно достигане до крайния потребител</strong>.
                                         </p>
 
-                                        <p>
-                                            Разполагаме със силен и отговорен
-                                            екип от професионалисти, специализирани
-                                            в изработката на опаковки от велпапе.
+                                        <p class="mb-3">
+                                            За нас е важно да бъдем не просто производител, а
+                                            <strong>надежден партньор</strong>, който разбира нуждите на своите
+                                            клиенти, предлага подходящи решения и изгражда дългосрочни
+                                            взаимоотношения, основани на <strong>доверие, коректност
+                                                и професионализъм</strong>.
                                         </p>
 
                                     </div>
@@ -470,28 +425,75 @@
 
                             </div>
 
-                            <div class="tab-pane fade"
-                                id="history"
-                                role="tabpanel"
-                                aria-labelledby="history-tab">
+                            <!-- Защо нас? -->
+                            <div class="tab-pane fade" id="vission" role="tabpanel" aria-labelledby="vission-tab">
 
                                 <div class="d-sm-flex gap-4 mb-3">
 
                                     <div class="tab-txt">
 
-                                        <p>
-                                            От 1996 година работим с малки,
-                                            средни и големи клиенти.
-                                            Независимо от поставената задача,
-                                            винаги подхождаме професионално.
+                                        <p class="mb-3">
+                                            Избирайки <strong>ЮКОН ООД</strong>, Вие се доверявате на
+                                            дългогодишен опит, професионализъм и отговорно отношение
+                                            към всяка поръчка.
                                         </p>
 
-                                        <p>
-                                            Няма по-голямо признание от доволните
-                                            клиенти. Това ни насърчава постоянно
-                                            да развиваме своите способности
-                                            и да повишаваме качеството на
-                                            нашите продукти.
+                                        <p class="mb-3">
+                                            Зад качеството на нашите опаковки стои екип от специалисти,
+                                            за които <strong>прецизната изработка, индивидуалният подход
+                                                и удовлетвореността на клиента</strong> са основен приоритет.
+                                        </p>
+
+                                        <p class="mb-3">
+                                            Ние разбираме, че всеки бизнес има своите специфични
+                                            потребности. Затова предлагаме <strong>практични и функционални
+                                                решения, съобразени с Вашите изисквания</strong>, като държим
+                                            на коректността и поетите ангажименти.
+                                        </p>
+
+                                        <p class="mb-3">
+                                            С нас получавате не просто качествена опаковка, а
+                                            <strong>сигурност, доверие и партньорство, на което
+                                                можете да разчитате</strong>.
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                            <!-- Нашият опит -->
+                            <div class="tab-pane fade" id="history" role="tabpanel" aria-labelledby="history-tab">
+
+                                <div class="d-sm-flex gap-4 mb-3">
+
+                                    <div class="tab-txt">
+
+                                        <p class="mb-3">
+                                            <strong>Дългогодишният ни опит в производството на опаковки
+                                                от велпапе</strong> ни дава задълбочено разбиране за потребностите
+                                            на бизнеса в различни отрасли. През годините сме работили
+                                            с малки предприятия, утвърдени компании и големи производители,
+                                            натрупвайки ценни знания и практически опит.
+                                        </p>
+
+                                        <p class="mb-3">
+                                            За Вас като наши клиенти това означава <strong>увереност в избора
+                                                на подходяща опаковка, компетентно съдействие и професионален
+                                                подход</strong> дори при по-специфични изисквания.
+                                        </p>
+
+                                        <p class="mb-3">
+                                            <strong>Доверието на клиентите</strong>, които ни избират през
+                                            годините, е най-голямото признание за нашата работа
+                                            и мотивация да продължаваме да се развиваме.
+                                        </p>
+
+                                        <p class="mb-3">
+                                            <strong>
+                                                Три десетилетия натрупан опит в полза на Вашия бизнес.
+                                            </strong>
                                         </p>
 
                                     </div>

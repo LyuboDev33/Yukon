@@ -1829,10 +1829,17 @@ body {
     border-color: #c8d3df;
     transform: translateY(-2px);
 }
+.main-page-boxes {
+    position: relative;
+    top: 190px;
+}
 
 /* Responsive */
 
 @media (max-width: 767px) {
+    .main-page-boxes {
+        top: 0;
+    }
     .yk-success__card {
         padding: 45px 24px;
         border-radius: 18px;
@@ -1859,10 +1866,6 @@ body {
 }
 
 
-.main-page-boxes {
-    position: relative;
-    top: 190px;
-}
 
 .choose-media {
     height: 100%;
