@@ -122,7 +122,9 @@
                                 <h3 class="display-5">Местоположение</h3>
 
                                 <div class="d-flex align-items-center justify-content-between border-bottom">
-                                    <img src="{{ asset('/assets/images/icons/location.svg') }}" alt="Местоположение"
+                                    <img
+                                        height="45"
+                                        src="{{ asset('/assets/images/about/about-about.png') }}" alt="Местоположение"
                                         loading="lazy">
 
                                     <span class="h4 mb-0">Кюстендил</span>
@@ -163,7 +165,7 @@
                                 <h3 class="display-5">Нашата специализация</h3>
 
                                 <div class="d-flex align-items-center justify-content-between border-bottom">
-                                    <img height="45" src="{{ asset('/assets/images/about/about-about.png') }}"
+                                    <img height="45" src="{{ asset('/assets/images/about/about-velpape.png') }}"
                                         alt="Опаковки от велпапе" loading="lazy">
 
                                     <span class="h4 mb-0">Велпапе</span>

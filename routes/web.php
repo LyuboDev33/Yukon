@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\EmailController;
 use App\Http\Controllers\FrontEndController;
 use App\Http\Controllers\OfferController;
 use App\Http\Controllers\OrdersController;
@@ -48,6 +49,7 @@ Route::post('/order/create', [OrdersController::class, 'create'])->name('order.c
 
 /** All offer routes */
 Route::post('/offers/store', [OfferController::class, 'store'])->name('offers.store');
+Route::post('/email-contact-form', [EmailController::class, 'contactForm'])->name('email.contact-form');
 
 
 /** All wishlist routes */

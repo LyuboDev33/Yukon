@@ -1121,15 +1121,17 @@
                                 {{-- <span><i class="fa-regular fa-lightbulb"></i>
                                     Материали</span> --}}
                             </div>
-                            <h3 class="display-4"><a href="#materiali">Видове велпапе и приложение</a></h3>
-                            <div class="blog-footer border-top"><a href="#materiali" class="link-btn">Научете повече
-                                    <i class="fa-solid fa-circle-arrow-right"></i></a></div>
+                            <h3 class="display-4"><a href="{{ route('materials')  }}">Видове велпапе и приложение</a></h3>
+                            <div class="blog-footer border-top">
+                                <a href="{{ route('materials')  }}" class="link-btn">Научете повече
+                                    <i class="fa-solid fa-circle-arrow-right"></i></a>
+                            </div>
                         </div>
                     </article>
                 </div>
                 <div class="col-xl-4 col-md-6 fadeInUp" data-delay=".4">
                     <article class="blog-entry2 bg-info round">
-                        <div class="blog-thumb"><a href="#produkti"><img
+                        <div class="blog-thumb"><a href="{{ route('shop.index') }}"><img
                                     src="/assets/images/welcome/vtora-products.jpg?v={{ filemtime(public_path('assets/images/welcome/vtora-products.jpg')) }}"
                                     alt="Транспортни картонени кашони" class="img-fluid"></a></div>
                         <div class="blog-inner">
@@ -1137,8 +1139,8 @@
                                 {{-- <span><i class="fa-regular fa-box"></i>
                                     Продукти</span> --}}
                             </div>
-                            <h3 class="display-4"><a href="#produkti">Как да изберете транспортен кашон</a></h3>
-                            <div class="blog-footer border-top"><a href="#produkti" class="link-btn">Разгледайте
+                            <h3 class="display-4"><a href="{{ route('shop.index') }}">Как да изберете транспортен кашон</a></h3>
+                            <div class="blog-footer border-top"><a href="{{ route('shop.index') }}" class="link-btn">Разгледайте
                                     продуктите <i class="fa-solid fa-circle-arrow-right"></i></a></div>
                         </div>
                     </article>

@@ -37,17 +37,20 @@
 
     <!-- Promo Section Start -->
     <section class="promo-sec bg-cover jarallax" data-jarallax data-speed=".4">
+
         <div class="parallax-overly"></div>
 
         <div class="container">
             <div class="row">
                 <div class="col-lg-12">
+
                     <div class="promo-wrap">
 
                         <h1 class="display-2 text-info">Контакти</h1>
 
                         <nav aria-label="breadcrumb">
                             <ol class="breadcrumb">
+
                                 <li class="breadcrumb-item">
                                     <a href="{{ route('home') }}">Начало</a>
                                 </li>
@@ -55,13 +58,16 @@
                                 <li class="breadcrumb-item active" aria-current="page">
                                     Контакти
                                 </li>
+
                             </ol>
                         </nav>
 
                     </div>
+
                 </div>
             </div>
         </div>
+
     </section>
     <!-- Promo Section End -->
 
@@ -89,59 +95,141 @@
                     и възможностите за изработка.
                 </p>
 
-                <!-- Custom Packaging Information -->
-                <div class="custom-packaging-info mt-4 p-4 bg-white rounded-3 text-start">
-
-                    <h3 class="h5 fw-bold mb-3">
-                        <i class="fa-solid fa-box-open me-2"></i>
-                        Нуждаете се от опаковка по индивидуален размер?
-                    </h3>
-
-                    <p class="mb-3">
-                        Всеки продукт е различен и е важно да е в подходяща опаковка.
-                    </p>
-
-                    <p class="mb-3">
-                        Като <strong>производител на кашони и кутии от велпапе</strong>,
-                        ние Ви предлагаме индивидуални решения, съобразени с Вашите
-                        нужди, изисквания и спецификата на продукта.
-                    </p>
-
-                    <p class="mb-3">
-                        За да Ви предложим най-подходящото решение, изпратете ни желаните
-                        размери – <strong>дължина, ширина и височина</strong>, като уточните
-                        дали са външни или вътрешни, както и необходимото количество.
-                    </p>
-
-                    <p class="mb-3">
-                        Ако изпитвате затруднения при избора на материал, конструкция
-                        или вид велпапе, не се колебайте да се свържете с нас.
-                        С опита и познанията си ще Ви съдействаме при избора на опаковка,
-                        която съчетава <strong>надеждна защита, функционалност
-                            и икономическа ефективност</strong>.
-                    </p>
-
-                    <p class="mb-3">
-                        Вярваме, че добрата опаковка започва с разбирането на Вашите
-                        потребности, а успешното партньорство – с доверието
-                        и добрата комуникация.
-                    </p>
-
-                    <p class="mb-3">
-                        <strong>
-                            Споделете с нас Вашите изисквания, а ние ще се погрижим
-                            за подходящото решение!
-                        </strong>
-                    </p>
-
-
-                </div>
-                <!-- End Custom Packaging Information -->
-
             </div>
 
 
-            <div class="row pt-3 g-4">
+            <!-- Custom Packaging Information and Contact Form -->
+            <div class="row g-4 mt-4 align-items-stretch">
+
+                <!-- Custom Packaging Information -->
+                <div class="col-lg-7">
+
+                    <div class="custom-packaging-info p-4 bg-white rounded-3 text-start h-100">
+
+                        <h3 class="h5 fw-bold mb-3">
+                            <i class="fa-solid fa-box-open me-2"></i>
+                            Нуждаете се от опаковка по индивидуален размер?
+                        </h3>
+
+                        <p class="mb-3">
+                            Всеки продукт е различен и е важно да е в подходяща опаковка.
+                        </p>
+
+                        <p class="mb-3">
+                            Като <strong>производител на кашони и кутии от велпапе</strong>,
+                            ние Ви предлагаме индивидуални решения, съобразени с Вашите
+                            нужди, изисквания и спецификата на продукта.
+                        </p>
+
+                        <p class="mb-3">
+                            За да Ви предложим най-подходящото решение, изпратете ни желаните
+                            размери – <strong>дължина, ширина и височина</strong>, като уточните
+                            дали са външни или вътрешни, както и необходимото количество.
+                        </p>
+
+                        <p class="mb-3">
+                            Ако изпитвате затруднения при избора на материал, конструкция
+                            или вид велпапе, не се колебайте да се свържете с нас.
+                            С опита и познанията си ще Ви съдействаме при избора на опаковка,
+                            която съчетава <strong>надеждна защита, функционалност
+                                и икономическа ефективност</strong>.
+                        </p>
+
+                        <p class="mb-3">
+                            Вярваме, че добрата опаковка започва с разбирането на Вашите
+                            потребности, а успешното партньорство – с доверието
+                            и добрата комуникация.
+                        </p>
+
+                        <p class="mb-0">
+                            <strong>
+                                Споделете с нас Вашите изисквания, а ние ще се погрижим
+                                за подходящото решение!
+                            </strong>
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Contact Form -->
+                <div class="col-lg-5">
+
+                    <div class="custom-packaging-info p-4 bg-white rounded-3 text-start h-100">
+
+                        <h3 class="h5 fw-bold mb-3">
+                            <i class="fa-solid fa-paper-plane me-2"></i>
+                            Изпратете запитване
+                        </h3>
+
+                        <p class="mb-4">
+                            Попълнете формата по-долу и нашият екип ще се свърже с Вас.
+                        </p>
+
+                        <form action="{{ route('email.contact-form') }}" method="POST">
+
+                            @csrf
+
+                            <!-- Name -->
+                            <div class="mb-3">
+
+                                <label for="name" class="form-label fw-bold">
+                                    Вашето име <span class="text-danger">*</span>
+                                </label>
+
+                                <input type="text" class="form-control" id="name" name="name"
+                                    placeholder="Въведете Вашето име" value="{{ old('name') }}" autocomplete="name"
+                                    required>
+
+                            </div>
+
+
+                            <!-- Phone Number -->
+                            <div class="mb-3">
+
+                                <label for="phone" class="form-label fw-bold">
+                                    Телефонен номер <span class="text-danger">*</span>
+                                </label>
+
+                                <input type="tel" class="form-control" id="phone" name="phone"
+                                    placeholder="Въведете телефонен номер" value="{{ old('phone') }}"
+                                    autocomplete="tel" required>
+
+                            </div>
+
+
+                            <!-- Message -->
+                            <div class="mb-4">
+
+                                <label for="message" class="form-label fw-bold">
+                                    Вашето запитване <span class="text-danger">*</span>
+                                </label>
+
+                                <textarea class="form-control" id="message" name="message" rows="7"
+                                    placeholder="Опишете желаната опаковка, размери, количество и други изисквания..." required>{{ old('message') }}</textarea>
+
+                            </div>
+
+
+                            <!-- Submit Button -->
+                            <button type="submit" class="btn btn-primary w-100">
+                                Изпрати запитване
+                                <i class="fa-solid fa-paper-plane ms-2"></i>
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </div>
+            <!-- End Custom Packaging Information and Contact Form -->
+
+
+            <!-- Contact Cards -->
+            <div class="row pt-3 g-4 mt-3">
 
                 <!-- Petar Petrov -->
                 <div class="col-lg-6">
@@ -179,6 +267,7 @@
                         <h4 class="card-meta">КОНТАКТ</h4>
 
                     </div>
+
                 </div>
 
 
@@ -218,9 +307,11 @@
                         <h4 class="card-meta">КОНТАКТ</h4>
 
                     </div>
+
                 </div>
 
             </div>
+            <!-- End Contact Cards -->
 
 
             <!-- Company Contact Information -->
@@ -266,10 +357,62 @@
                 </div>
 
             </div>
+            <!-- End Company Contact Information -->
 
         </div>
 
     </section>
     <!-- Contact Section End -->
+
+    @if (session('messageSent'))
+        <div class="modal fade yukon-success-modal" id="messageSentModal" tabindex="-1"
+            aria-labelledby="messageSentModalLabel" aria-hidden="true">
+
+            <div class="modal-dialog modal-dialog-centered">
+
+                <div class="modal-content">
+
+                    <button type="button" class="btn-close yukon-modal-close" data-bs-dismiss="modal"
+                        aria-label="Затвори">
+                    </button>
+
+                    <div class="modal-body text-center">
+
+                        <div class="yukon-success-icon">
+                            <i class="fa-solid fa-check"></i>
+                        </div>
+
+                        <span class="yukon-modal-subtitle">
+                            БЛАГОДАРИМ ВИ ЗА ДОВЕРИЕТО
+                        </span>
+
+                        <h3 id="messageSentModalLabel">
+                            Успешно изпратено запитване!
+                        </h3>
+
+                        <p>
+                            {{ session('messageSent') }}
+                        </p>
+
+                        <button type="button" class="btn btn-primary yukon-modal-button" data-bs-dismiss="modal">
+                            Разбрах
+                            <i class="fa-solid fa-check ms-2"></i>
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <script>
+            document.addEventListener('DOMContentLoaded', function() {
+                const modal = new bootstrap.Modal(document.getElementById('messageSentModal'));
+                modal.show();
+            });
+        </script>
+    @endif
 
 </x-frontend>
